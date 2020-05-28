@@ -11,3 +11,4 @@ ______________________           ___________
 ________________________|     |_____________   PH1 (55ns positive pulse)
 
 ```
+These timings are based on average-case performance of HCMOS gates of the era and could be tighter on a cold system and slower on a very hot system. I would say these are +/-8ns, or about 7-23ns per gate.
